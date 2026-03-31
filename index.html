@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For You ❤️</title>
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Google Fonts: Dancing Script for headers, Outfit for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Floating Background Elements Container -->
+  <div id="background-elements"></div>
+
+  <!-- Special Message Popup -->
+  <div class="popup-overlay" id="messagePopup">
+    <div class="popup-content">
+      <i class="fa-solid fa-heart fa-beat heartbeat-icon text-pink"></i>
+      <h2>You mean everything to me ❤️</h2>
+      <p>I just wanted to remind you how special you are.</p>
+      <button id="closePopupBtn" class="btn">Keep reading</button>
+    </div>
+  </div>
+
+  <!-- Music Player Fixed at Bottom Left -->
+  <div class="music-player">
+    <div class="vinyl-record" id="vinylRecord">
+      <i class="fa-solid fa-music"></i>
+    </div>
+    <audio id="bg-music" loop>
+      <source src="assets/audio/Can't Help Falling In Love - Haley Reinhart (Lyrics).mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+    <button id="playMusicBtn" class="music-btn" title="Play/Pause Music">
+      <i class="fa-solid fa-play"></i>
+    </button>
+  </div>
+
+  <!-- Hero Section -->
+  <header class="hero-section" id="home">
+    <div class="hero-content">
+      <h1 class="romantic-title">For You ❤️</h1>
+      <p class="subtitle">A little corner of the internet, just for us.</p>
+      <button id="startBtn" class="btn open-heart-btn">Open My Heart</button>
+    </div>
+    
+    <!-- Cute Cat Peeking Element -->
+    <div class="cute-cat-container">
+      <i class="fa-solid fa-cat cat-icon"></i>
+      <div class="cat-tail"></div>
+      <div class="paw paw-1"><i class="fa-solid fa-paw"></i></div>
+      <div class="paw paw-2"><i class="fa-solid fa-paw"></i></div>
+    </div>
+  </header>
+
+  <!-- Our Story Section (Timeline) -->
+  <section class="section" id="our-story">
+    <div class="container">
+      <h2 class="section-title">Our Story <i class="fa-solid fa-book-open text-primary"></i></h2>
+      <div class="timeline">
+        
+        <div class="timeline-item left">
+          <div class="timeline-content">
+            <h3>How We Met</h3>
+            <p>The day you walked into my life, everything changed for the better. I knew there was something incredibly special about you. Destiny brought us together~</p>
+          </div>
+        </div>
+
+        <div class="timeline-item right">
+          <div class="timeline-content">
+            <h3>Our Moments & Calls</h3>
+            <p>I remember laughing for hours, feeling like I had known you forever. Every second felt like magic. You made me forget that I was an introvert hahahaw</p>
+          </div>
+        </div>
+
+        <div class="timeline-item left">
+          <div class="timeline-content">
+            <h3>Becoming "Us"</h3>
+            <p>Realizing that you were the one I wanted to share my everyday adventures with. I'll love you forever and ever babyyy 🩷</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery -->
+  <section class="section bg-soft" id="gallery">
+    <div class="container">
+      <h2 class="section-title">Memories <i class="fa-solid fa-camera-retro text-primary"></i></h2>
+      <p class="section-subtitle">A collection of our favorite moments together.</p>
+      <div class="gallery-grid">
+        <!-- Placeholders for images -->
+        <div class="gallery-item"><img src="assets/images/memory1.jpeg" alt="Memory 1"></div>
+        <div class="gallery-item"><img src="assets/images/memory2.jpeg" alt="Memory 2"></div>
+        <div class="gallery-item"><img src="assets/images/memory3.jpeg" alt="Memory 3"></div>
+        <div class="gallery-item"><img src="assets/images/memory4.jpeg" alt="Memory 4"></div>
+        <div class="gallery-item"><img src="assets/images/memory5.jpeg" alt="Memory 5"></div>
+        <div class="gallery-item"><img src="assets/images/memory6.jpeg" alt="Memory 6"></div>
+      </div>
+    </div>
+
+    <!-- Lightbox for Gallery -->
+    <div id="lightbox" class="lightbox">
+      <span class="close-lightbox">&times;</span>
+      <img class="lightbox-content" id="lightbox-img">
+    </div>
+  </section>
+
+  <!-- Love Notes Section -->
+  <section class="section" id="love-notes">
+    <div class="container">
+      <h2 class="section-title">Love Notes <i class="fa-solid fa-envelope-open-text text-primary"></i></h2>
+      <p class="section-subtitle">Tap an envelope to read a little note from my heart to yours.</p>
+      <div class="notes-grid">
+        
+        <div class="note-card">
+          <div class="note-inner">
+            <div class="note-front">
+              <i class="fa-regular fa-envelope"></i>
+              <p>For my love</p>
+            </div>
+            <div class="note-back">
+              <p>You have the most beautiful soul. Thank you for always coming back to me ❤️</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="note-card">
+          <div class="note-inner">
+            <div class="note-front">
+              <i class="fa-regular fa-envelope"></i>
+              <p>Open me!</p>
+            </div>
+            <div class="note-back">
+              <p>I love you a little more with each coming day my love 😙</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="note-card">
+          <div class="note-inner">
+            <div class="note-front">
+              <i class="fa-regular fa-envelope"></i>
+              <p>To the best boy</p>
+            </div>
+            <div class="note-back">
+              <p>I love your smile, your laugh, and the way you look at me. You're my everything nannaluuu💕</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Reasons I Love You -->
+  <section class="section bg-soft" id="reasons">
+    <div class="container">
+      <h2 class="section-title">Reasons I Love You <i class="fa-solid fa-star text-primary"></i></h2>
+      <div class="reasons-list">
+        <div class="reason-item" onclick="this.classList.toggle('revealed')">
+          <div class="reveal-hint">Click to reveal ✨</div>
+          <div class="reason-text">Because you always know how to make me laugh, even on my bad days🥰</div>
+        </div>
+        <div class="reason-item" onclick="this.classList.toggle('revealed')">
+          <div class="reveal-hint">Click to reveal ✨</div>
+          <div class="reason-text">For the way you always protect me and lookout for me😭</div>
+        </div>
+        <div class="reason-item" onclick="this.classList.toggle('revealed')">
+          <div class="reveal-hint">Click to reveal ✨</div>
+          <div class="reason-text">Because of your endlessly sweet hugs and kisses😘</div>
+        </div>
+        <div class="reason-item" onclick="this.classList.toggle('revealed')">
+          <div class="reveal-hint">Click to reveal ✨</div>
+          <div class="reason-text">You are my best friend and the love of my life🩷</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <i class="fa-solid fa-cat footer-cat" style="font-size: 2rem; color: var(--primary);"></i>
+      <p>Made with love, just for you. ❤️</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
